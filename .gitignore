@@ -1,0 +1,8 @@
+﻿# Ignore system folders and temporary files
+AppData/
+Documents/
+Local Settings/
+Temporary Internet Files/
+*.log
+*.tmp
+*.bak
